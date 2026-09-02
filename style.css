@@ -260,73 +260,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Responsive */
-@media screen and (max-width: 955px) {
-  nav {
-    flex-direction: column;
-    padding: 2rem;
-  }
-
-  .menu a {
-    margin: 0;
-    font-size: small;
-  }
-
-  .menu {
-    gap: 1rem;
-  }
-
-  .logo h1 {
-    margin-top: 0;
-    font-size: 30px;
-  }
-
-  #hero {
-    flex-direction: column-reverse;
-    padding: 2rem;
-  }
-
-  .kiri,
-  .kanan {
-    width: 100%;
-  }
-
-  .kanan {
-    justify-content: center;
-  }
-
-  .kiri {
-    text-align: center;
-  }
-
-  .card {
-    justify-content: center;
-  }
-
-  .button {
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .button a {
-    margin-right: 0;
-  }
-
-  #skills {
-    padding: 2rem;
-  }
-
-  .card {
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .item {
-    width: 100%;
-    box-sizing: border-box;
-  }
-}
-
 .contact {
   width: 100%;
   max-width: 800px;
@@ -527,4 +460,87 @@ html {
   color:#b3e5fc;
   margin-top: 0;
   padding-top: 0;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 955px) {
+  nav {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .menu a {
+    margin: 0;
+    font-size: small;
+  }
+
+  .menu {
+    gap: 1rem;
+  }
+
+  .logo h1 {
+    margin-top: 0;
+    font-size: 30px;
+  }
+
+  #hero {
+    flex-direction: column-reverse;
+    padding: 2rem;
+  }
+
+  .kiri,
+  .kanan {
+    width: 100%;
+  }
+
+  .kanan {
+    justify-content: center;
+  }
+
+  .kiri {
+    text-align: center;
+  }
+
+  .card {
+    justify-content: center;
+  }
+
+  .button {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .button a {
+    margin-right: 0;
+  }
+
+  #skills {
+    padding: 2rem;
+  }
+
+  .card {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .item {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .contact-row {
+    flex-direction: column;
+  }
+
+  .contact {
+    margin: 0 auto;
+    width: 80%;
+  }
+
+  .right iframe {
+    width: 100%;
+  }
+
+
 }
